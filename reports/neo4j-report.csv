@@ -1,0 +1,5 @@
+Database,Benchmark,Average(ms),Minimum(ms),Maximum(ms),P50(ms),P95(ms),Throughput(qps)
+Neo4j,Traversal,297.15,240,347,316,347,3.365303718660609
+Neo4j,Lookup,349.2,226,1187,319,1187,2.86368843069874
+Neo4j,Aggregation,334.8,249,639,320,639,2.986857825567503
+Neo4j,Mixed Workload,963.4,736,1361,960,1361,1.0379904504878554

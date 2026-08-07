@@ -1,0 +1,5 @@
+Database,Benchmark,Average(ms),Minimum(ms),Maximum(ms),P50(ms),P95(ms),Throughput(qps)
+CognoDB,Traversal,300.45,265,354,293,354,3.328340822100183
+CognoDB,Lookup,319.55,289,354,321,354,3.1294007197621654
+CognoDB,Aggregation,330.1,252,626,318,626,3.0293850348379276
+CognoDB,Mixed Workload,969.85,743,1433,959,1433,1.0310872815383822

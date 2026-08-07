@@ -13,39 +13,39 @@ import com.alpha.benchmark_api.model.Edge;
 @Component
 public class NodeIdProvider {
 
-    private final List<Long> nodeIds = new ArrayList<>();
+	private final List<Long> nodeIds = new ArrayList<>();
 
-    private final Random random = new Random();
+	private final Random random = new Random();
 
-    public void initialize(List<Edge> edges) {
+	public void initialize(List<Edge> edges) {
 
-        Set<Long> unique = new HashSet<>();
+		Set<Long> unique = new HashSet<>();
 
-        for (Edge edge : edges) {
+		for (Edge edge : edges) {
 
-            unique.add(edge.getSource());
-            unique.add(edge.getDestination());
+			unique.add(edge.getSource());
+			unique.add(edge.getDestination());
 
-        }
+		}
 
-        nodeIds.clear();
+		nodeIds.clear();
 
-        nodeIds.addAll(unique);
+		nodeIds.addAll(unique);
 
-        System.out.println("--------------------------------");
-        System.out.println("Unique Nodes : " + nodeIds.size());
-        System.out.println("--------------------------------");
+		System.out.println("--------------------------------");
+		System.out.println("Unique Nodes : " + nodeIds.size());
+		System.out.println("--------------------------------");
 
-    }
+	}
 
-    public long randomNode() {
+	public long randomNode() {
 
-        return nodeIds.get(
+		return nodeIds.get(
 
-                random.nextInt(nodeIds.size())
+				random.nextInt(nodeIds.size()+1)
 
-        );
+		);
 
-    }
+	}
 
 }
